@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Floreza — Hand made Ribbon florals</title>
+  <meta name="description" content="Floreza — Hand made ribbon florals. Elegant, handcrafted floral pieces for weddings, gifts and events." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --rose-1: #f6d1d9; /* light rose */
+      --rose-2: #ef97a7; /* deeper rose */
+      --accent: #8b3b4e; /* rich rose accent */
+      --white: #ffffff;
+      --muted: #6b6b6b;
+      --max-width: 1100px;
+      --radius: 16px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      background:linear-gradient(180deg,var(--rose-1) 0%, var(--white) 60%);
+      min-height:100vh;
+    }
+    .container{max-width:var(--max-width);margin:0 auto;padding:36px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--white),#fff8fa);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(139,59,78,0.12)}
+    .logo h1{font-family:'Playfair Display';margin:0;color:var(--accent);font-size:22px}
+    .brand-text{line-height:1}
+    .brand-text .title{font-family:'Playfair Display';font-weight:700;font-size:20px;color:var(--accent)}
+    .brand-text .subtitle{font-size:12px;color:var(--muted)}
+    nav a{margin-left:16px;text-decoration:none;color:#333;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:32px}
+    .hero-left{padding:28px;background:rgba(255,255,255,0.75);border-radius:var(--radius);box-shadow:0 8px 30px rgba(139,59,78,0.06)}
+    .eyebrow{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:1px}
+    .hero h2{font-family:'Playfair Display';font-size:38px;margin:6px 0 12px;color:#5a2b36}
+    .hero p{margin:0 0 18px;color:#444}
+    .cta-row{display:flex;gap:12px;align-items:center}
+    .btn{padding:12px 18px;border-radius:12px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--accent);color:var(--white)}
+    .btn-ghost{background:transparent;border:2px solid rgba(0,0,0,0.06)}
+
+    /* hero-right preview box */
+    .preview-card{background:linear-gradient(180deg,rgba(255,255,255,0.9),#fff);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(139,59,78,0.06)}
+    .preview-card img{max-width:100%;height:240px;object-fit:cover;border-radius:10px}
+    .preview-caption{font-size:13px;color:var(--muted)}
+
+    /* Gallery */
+    .section{margin-top:36px}
+    .section h3{font-family:'Playfair Display';color:var(--accent);margin:0 0 12px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .gallery .cell{background:var(--white);border-radius:12px;overflow:hidden;min-height:120px;display:flex;align-items:center;justify-content:center}
+    .gallery img{width:100%;height:100%;object-fit:cover}
+
+    /* upload area */
+    .upload-area{display:flex;gap:12px;align-items:center;padding:12px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.75),#fff8fa);border:2px dashed rgba(139,59,78,0.12)}
+    .upload-area input{display:none}
+    .upload-note{font-size:13px;color:var(--muted)}
+
+    footer{margin-top:40px;padding:18px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:520px){
+      .container{padding:18px}
+      .gallery{grid-template-columns:1fr}
+      .preview-card img{height:180px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <h1>F</h1>
+        </div>
+        <div class="brand-text">
+          <div class="title">Floreza</div>
+          <div class="subtitle"> The Elegance of Floral</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <div class="eyebrow">Handcrafted • Elegant • Lasting</div>
+          <h2>Floreza — ribbon florals made with love</h2>
+          <p>Delicate ribbon blooms, artfully handcrafted for weddings, gifts, and special moments. Each piece is designed to be both timeless and joy-bringing.</p>
+          <div class="cta-row">
+            <button class="btn btn-primary" onclick="document.getElementById('upload').click()">Upload Photos</button>
+            <a class="btn btn-ghost" href="mailto:hello@floreza.example">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="preview-card" aria-hidden="false">
+          <img id="heroPreview" src="https://via.placeholder.com/520x320.png?text=Your+Flower+Photo" alt="Preview of floral product">
+          <div class="preview-caption">Upload your photos to preview them here.</div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section">
+        <h3>Featured Arrangements</h3>
+        <div class="upload-area">
+          <label for="upload" style="cursor:pointer;padding:8px 12px;border-radius:10px;background:var(--accent);color:var(--white);font-weight:700">Choose photos</label>
+          <div class="upload-note">(PNG / JPG, up to 12). Or drag & drop into your browser window.</div>
+          <input id="upload" type="file" accept="image/*" multiple />
+        </div>
+
+        <div id="galleryGrid" class="gallery" style="margin-top:12px">
+          <!-- Image previews will appear here -->
+          <div class="cell"><img src="https://via.placeholder.com/400x300.png?text=Floreza+1" alt="Floreza arrangement 1"></div>
+          <div class="cell"><img src="https://via.placeholder.com/400x300.png?text=Floreza+2" alt="Floreza arrangement 2"></div>
+          <div class="cell"><img src="https://via.placeholder.com/400x300.png?text=Floreza+3" alt="Floreza arrangement 3"></div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h3>About Floreza</h3>
+        <p style="max-width:720px">Floreza creates handmade ribbon florals with attention to detail and a love for color. We specialize in bespoke pieces for celebrations and everyday joy. Each order is crafted by hand using quality ribbons and materials.</p>
+      </section>
+
+      <section id="contact" class="section">
+        <h3>Contact</h3>
+        <p>For orders & custom requests email <a href="mailto:hello@floreza.example">hello@floreza.example</a> or message us on social media.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Floreza</div>
+      <div style="display:flex;gap:12px">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const upload = document.getElementById('upload');
+    const gallery = document.getElementById('galleryGrid');
+    const heroPreview = document.getElementById('heroPreview');
+
+    function createPreview(src, alt){
+      const cell = document.createElement('div');
+      cell.className = 'cell';
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = alt || 'Floreza photo';
+      cell.appendChild(img);
+      return cell;
+    }
+
+    upload.addEventListener('change', (e)=>{
+      const files = Array.from(e.target.files).slice(0,12);
+      if(!files.length) return;
+      // clear gallery but keep existing placeholders if you want. Here we replace.
+      gallery.innerHTML = '';
+      files.forEach((file, idx)=>{
+        const reader = new FileReader();
+        reader.onload = (ev)=>{
+          gallery.appendChild(createPreview(ev.target.result, file.name));
+          if(idx===0) heroPreview.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    });
+
+    // Drag & drop support for the whole window
+    window.addEventListener('dragover', (e)=>{e.preventDefault();});
+    window.addEventListener('drop', (e)=>{
+      e.preventDefault();
+      const dt = e.dataTransfer;
+      if(!dt || !dt.files) return;
+      const items = Array.from(dt.files).filter(f => f.type.startsWith('image/')).slice(0,12);
+      if(!items.length) return;
+      gallery.innerHTML = '';
+      items.forEach((file, idx)=>{
+        const reader = new FileReader();
+        reader.onload = (ev)=>{
+          gallery.appendChild(createPreview(ev.target.result, file.name));
+          if(idx===0) heroPreview.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    });
+  </script>
+</body>
+</html>
